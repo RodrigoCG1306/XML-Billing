@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lector de Facturas XML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📄 Lector de Facturas XML</h1>
+
+        <!-- Formulario para subir nueva factura -->
+        <form action="procesar.php" method="POST" enctype="multipart/form-data">
+            <label for="xmlFile">Selecciona un archivo XML:</label>
+            <input type="file" name="xmlFile" id="xmlFile" accept=".xml" required>
+           <br> <button type="submit">Subir y procesar</button>
+        </form>
+
+        <hr>
+
+        <!-- Botón para ver facturas ya cargadas -->
+        <form action="resultado.php" method="GET">
+            <input type="hidden" name="ver_todas" value="1">
+            <button type="submit" class="secondary">📂 Ver facturas pasadas</button>
+        </form>
+    </div>
+
+</body>
+</html>
